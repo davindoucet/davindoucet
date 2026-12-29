@@ -1,4 +1,4 @@
-[![Davin Doucet · Finance and interactive tools · Ottawa](https://raw.githubusercontent.com/davindoucet/My-Website/main/hello.svg)](https://davindoucet.com/)
+[![Davin Doucet · Finance and interactive tools](https://raw.githubusercontent.com/davindoucet/My-Website/3ca7a3bd25907a52e90a4176cb2ba9e74fd9f532/hello.svg)](https://davindoucet.com/)
 
 I build financial models and interactive tools. My favourite part is turning a question into something you can test by moving a slider or dragging a point on a chart.
 
