@@ -1,10 +1,18 @@
 [![Davin Doucet · Finance and interactive tools](https://raw.githubusercontent.com/davindoucet/My-Website/3ca7a3bd25907a52e90a4176cb2ba9e74fd9f532/hello.svg)](https://davindoucet.com/)
 
-I build financial models and interactive tools. My favourite part is turning a question into something you can test by moving a slider or dragging a point on a chart.
+I build financial models and interactive tools. I like starting with a question you can test yourself, from how much to pay for a company to what happens to a bond when interest rates move.
 
 [Portfolio ↗](https://davindoucet.com/) · [LinkedIn ↗](https://www.linkedin.com/in/davin-doucet)
 
-### Selected projects
+### Featured project
+
+[![Deal Atlas · Should Graco acquire Gorman-Rupp?](https://raw.githubusercontent.com/davindoucet/My-Website/main/deal-atlas/cover.svg)](https://davindoucet.com/deal-atlas/?play=1)
+
+**Can a deal lift earnings and still destroy value?** I modeled a hypothetical acquisition of Gorman-Rupp by Graco using five years of SEC filings. In my base case, earnings per share rise 2.3% in year three, but Graco would pay $318 million more than the deal is worth after fees.
+
+[**Play the four-minute case**](https://davindoucet.com/deal-atlas/?play=1) · [Test a bid](https://davindoucet.com/deal-atlas/#25) · [Read the memo](https://davindoucet.com/deal-atlas/files/Memo.pdf) · [Excel model](https://davindoucet.com/deal-atlas/files/Deal-Atlas.xlsx) · [Code](https://github.com/davindoucet/My-Website/tree/main/deal-atlas)
+
+### More projects
 
 [![Yield Atlas · Explore historical Treasury yields](https://raw.githubusercontent.com/davindoucet/My-Website/main/cover.svg)](https://davindoucet.com/#atlas/2023-06/2011-01)
 
