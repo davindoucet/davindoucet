@@ -6,7 +6,7 @@ I build financial models and interactive tools. I like starting with a question 
 
 ### Featured project
 
-[![Deal Atlas · Should Graco acquire Gorman-Rupp?](https://raw.githubusercontent.com/davindoucet/My-Website/main/deal-atlas/cover.svg)](https://davindoucet.com/deal-atlas/?play=1)
+[![Deal Atlas · Should Graco acquire Gorman-Rupp?](https://raw.githubusercontent.com/davindoucet/My-Website/ad9032d0e1609adbc298fd38eab9ad3116913b69/deal-atlas/cover.svg)](https://davindoucet.com/deal-atlas/?play=1)
 
 **Can a deal lift earnings and still destroy value?** I modeled a hypothetical acquisition of Gorman-Rupp by Graco using five years of SEC filings. In my base case, earnings per share rise 2.3% in year three, but Graco would pay $318 million more than the deal is worth after fees.
 
